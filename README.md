@@ -1,4 +1,4 @@
-```markdown
+
 # ReentrantLock vs Synchronized - Benchmark de Performance
 
 Comparação de performance entre `ReentrantLock` e `synchronized` em cenários de alta concorrência usando JMH (Java Microbenchmark Harness).
