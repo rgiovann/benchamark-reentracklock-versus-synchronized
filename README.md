@@ -17,10 +17,11 @@ Dois cenários testados:
 
 ## Resultados
 
-
+``` 
 Benchmark                                  Mode  Cnt  Score   Error  Units
 PizzariaBenchmark.benchmarkReentrantLock  thrpt    5  0.316 ± 0.063  ops/s
 PizzariaBenchmark.benchmarkSynchronized   thrpt    5  0.164 ± 0.011  ops/s
+```
 
 **ReentrantLock foi 92% mais rápido** (quase o dobro de throughput).
 
@@ -44,7 +45,7 @@ PizzariaBenchmark.benchmarkSynchronized   thrpt    5  0.164 ± 0.011  ops/s
 
 ### Executar Benchmark
 
-```bash
+``` 
 mvn clean package
 java -jar target/benchmarks.jar
 ```
